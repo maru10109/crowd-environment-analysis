@@ -2,6 +2,8 @@
 
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://crowd-environment-analysis.streamlit.app/)
 
+포스터:[poster.html](poster.html) · [poster.pdf](poster.pdf)
+
 ## 팀원
 - 20319 이마루
 - 20502 김경민
