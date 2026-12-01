@@ -864,3 +864,6 @@ with tab_raw:
         show(ko(env_raw))
         st.subheader("유동인구 원본")
         show(ko(pop_raw))
+# main.py의 env_raw, pop_raw가 만들어진 직후에 한 번만 실행하고 지워도 됩니다
+env_raw.to_csv("data/env_raw_mapo_1101_1114.csv", index=False)
+pop_raw.to_csv("data/pop_raw_mapo_1101_1114.csv", index=False)
